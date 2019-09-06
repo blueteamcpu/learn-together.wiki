@@ -1,0 +1,10 @@
+
+
+Front End Diagram
+https://www.lucidchart.com/documents/edit/c0b382af-3f3c-4184-bc55-c44eccbdf0a6/0_0?shared=true
+
+Database ERD
+https://www.lucidchart.com/documents/view/b268fe4c-1a70-4877-a89c-708c13fe2119/0_0
+
+Project Tiers
+https://docs.google.com/document/d/150HLhjrYl8RNVwkJlt2h38hj_DSvRe6WTjxplBbdFzg/edit?ts=5d6d58d2https://docs.google.com/document/d/150HLhjrYl8RNVwkJlt2h38hj_DSvRe6WTjxplBbdFzg/edit?ts=5d6d58d2
